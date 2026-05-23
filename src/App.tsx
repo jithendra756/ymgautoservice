@@ -1,9 +1,9 @@
 import { useState } from "react";
 import heroImg from "./assets/hero-auto.png";
 
-const PHONE = "+919876543210";
-const WHATSAPP = "919876543210";
-const BUSINESS_NAME = "Sri Balaji Auto Travels";
+const PHONE = "+917569866156";
+const WHATSAPP = "917569866156";
+const BUSINESS_NAME = "Sri Venkateswara Auto Travels";
 
 const telHref = `tel:${PHONE}`;
 const waHref = (msg: string) =>
@@ -30,9 +30,7 @@ const whyUs = [
 ];
 
 const areas = [
-  "Madurai", "Dindigul", "Trichy", "Karur", "Theni",
-  "Sivaganga", "Virudhunagar", "Ramnad", "Pudukkottai",
-  "Palani", "Kodaikanal", "Oddanchatram", "Usilampatti", "Melur",
+  "Kurnool", "Adoni", "Mantralayam", "Kodumur", "Nandavaram", "Aiza", "Isvi", "Kosigi", "Urukunda", "Panchamukhi", "Kasapuram", "Gutakal"
 ];
 
 const testimonials = [
